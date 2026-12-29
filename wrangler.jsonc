@@ -1,0 +1,9 @@
+{
+  // Cloudflare publishes the folder public/ of this repository after every push to main.
+  "name": "quiet-forest-3776",
+  "compatibility_date": "2026-12-28",
+  "assets": { "directory": "./public" },
+  // Only at cy130rg.com, not at an address of the account's own as well.
+  "workers_dev": false,
+  "preview_urls": false
+}
